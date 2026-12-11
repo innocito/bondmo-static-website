@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy | BondMo</title>
+<meta name="claude:search" content="Privacy policy page for the BondMo website, written in plain language. Covers what the contact form collects, cookies, third parties, retention and visitor rights. Light page with a floating navigation bar.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fa;--ink:#081128;--muted:#4a5366;--accent:#0e9f8e;--line:rgba(8,17,40,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.7 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+main{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+h1{font:800 clamp(32px,6vw,48px)/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.035em;margin-bottom:10px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:40px}
+h2{font:700 21px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;margin:38px 0 10px}
+p,li{color:#2b3550}
+p{margin-bottom:14px}
+ul{margin:0 0 14px 22px}li{margin-bottom:6px}
+.note{padding:16px 18px;border-radius:14px;background:#fff;border:1px solid var(--line);margin-bottom:30px;font-size:15px}
+footer{max-width:760px;margin:0 auto;padding:0 24px 48px;color:var(--muted);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+footer a{color:var(--muted)}footer a:hover{color:var(--ink)}
+
+:root{--card:#fff;--ease:cubic-bezier(.2,.8,.2,1)}
+nav.bar{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:34px;
+  padding:9px 10px 9px 20px;border-radius:999px;background:rgba(255,255,255,.7);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);
+  border:1px solid var(--line);box-shadow:0 8px 30px rgba(8,17,40,.06);animation:drop .9s var(--ease) both;transition:box-shadow .3s}
+nav.bar.stuck{box-shadow:0 14px 40px rgba(8,17,40,.14)}
+nav.bar img{height:22px;width:auto;display:block}
+nav.bar ul{display:flex;gap:24px;list-style:none;font-size:14px;color:var(--muted)}
+nav.bar ul a{white-space:nowrap;position:relative;padding:4px 0;color:inherit;text-decoration:none;transition:color .2s}
+nav.bar ul a:hover{color:var(--ink)}
+nav.bar ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav.bar ul a:hover::after{transform:scaleX(1)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;font-weight:600;font-size:14px;font-family:inherit;text-decoration:none;
+  border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(8,17,40,.14)}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover::before{transform:translateX(120%)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;position:relative;flex:none}
+.menu-btn span{position:absolute;left:12px;right:12px;height:1.8px;background:var(--ink);border-radius:2px;transition:transform .3s var(--ease),top .3s var(--ease)}
+.menu-btn span:nth-child(1){top:15px}.menu-btn span:nth-child(2){top:23px}
+nav.bar.open .menu-btn span:nth-child(1){top:19px;transform:rotate(45deg)}
+nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
+@media(max-width:820px){
+  nav.bar{width:calc(100% - 24px);justify-content:space-between;gap:10px;padding:8px 8px 8px 16px;top:10px}
+  nav.bar .cta-nav{margin-left:auto}
+  .menu-btn{display:block}
+  nav.bar ul{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:8px;border-radius:22px;
+    background:rgba(255,255,255,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:0 24px 50px -12px rgba(8,17,40,.25);
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .3s var(--ease),visibility 0s .3s}
+  nav.bar.open ul{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  nav.bar ul a{display:block;padding:14px 16px;font-size:16px;color:var(--ink);border-radius:14px}
+  nav.bar ul a:hover{background:var(--bg)}
+  nav.bar ul a::after{display:none}
+}
+@keyframes drop{from{opacity:0;transform:translate(-50%,-30px)}to{opacity:1;transform:translate(-50%,0)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+nav.bar ul,nav.bar li{margin:0;padding:0}
+.back{position:fixed;left:max(16px,calc((100vw - 760px)/2 - 8px));bottom:20px;z-index:40;display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;
+  background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 30px -8px rgba(8,17,40,.2);
+  font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.back:hover{transform:translateX(-3px);background:#fff;box-shadow:0 14px 34px -8px rgba(8,17,40,.28)}
+.back span{color:var(--accent);font-size:16px;line-height:1}
+@media(max-width:820px){.back{left:16px;bottom:16px}}
+footer{padding-bottom:96px!important}
+main{padding-top:120px!important}
+</style>
+</head>
+<body>
+<nav class="bar" id="nav" aria-label="Main">
+  <a href="index.html" aria-label="BondMo home"><img src="assets/logo-light.svg" alt="BondMo" width="109" height="22"></a>
+  <ul id="nav-links">
+    <li><a href="index.html#ai">AI</a></li><li><a href="index.html#product">Product</a></li>
+    <li><a href="index.html#data">Vehicle Data</a></li><li><a href="index.html#integrations">Integrations</a></li>
+  </ul>
+  <a class="btn cta-nav" href="index.html#contact">Get in Touch</a>
+  <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</nav>
+<a class="back" href="index.html" aria-label="Back to BondMo"><span aria-hidden="true">&larr;</span> Back to BondMo</a>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 11 December 2026</p>
+<div class="note">BondMo is currently in beta, ahead of its public launch. This policy covers this website. We will update it before launch and when our practices change.</div>
+
+<p>BondMo is a product of Optacity, a company registered in the United States ("Optacity", "we", "us"). This policy explains what information we collect through this website, how we use it, and the choices you have. We keep it deliberately simple: this website collects very little.</p>
+
+<h2>1. Information you give us</h2>
+<p>The only way you give us information is the "Get in Touch" form. When you press "Send Message", your own email app opens with a message addressed to us, pre-filled with what you entered:</p>
+<ul>
+  <li>your name and email address,</li>
+  <li>your role (for example fleet owner or rental operator), if you chose one, and</li>
+  <li>anything you wrote about your fleet and what you need.</li>
+</ul>
+<p>Nothing is sent to us until you press send in your email app. The form itself does not transmit your details to a server. The email is then handled by your email provider and ours, under their policies.</p>
+
+<h2>2. How we use it</h2>
+<ul>
+  <li>To reply to your enquiry and discuss how BondMo may fit your fleet.</li>
+  <li>To understand what fleet operators need, so we can shape BondMo before and after launch.</li>
+  <li>To contact you about BondMo in direct response to your enquiry. We do not add you to a marketing list without asking you first.</li>
+</ul>
+
+<h2>3. Cookies and tracking</h2>
+<p>This website does not set cookies and does not use analytics, advertising or tracking tools. If that changes, we will update this page and ask for consent where the law requires it.</p>
+
+<h2>4. Third parties</h2>
+<ul>
+  <li><strong>Web hosting.</strong> Our hosting provider receives technical data such as your IP address, browser type and the pages requested, and keeps standard server logs for security and reliability.</li>
+  <li><strong>Google Fonts.</strong> The page loads its typefaces from Google Fonts, which means your browser contacts Google's servers and your IP address is shared with Google. See Google's privacy policy for details.</li>
+  <li><strong>Email providers.</strong> Messages you send us pass through your email provider and ours.</li>
+</ul>
+<p>We do not sell or share your personal information for advertising.</p>
+
+<h2>5. How long we keep it</h2>
+<p>We keep enquiry emails for as long as needed to respond and to follow up on the conversation, and then delete them or keep them only where we are required to or have a legitimate business reason. Server logs are kept by our hosting provider for a short period under its own policy.</p>
+
+<h2>6. Your rights</h2>
+<p>Depending on where you live, for example under US state privacy laws such as those in California, or under the GDPR if you are in Europe, you may have the right to access the personal information we hold about you, correct it, delete it, object to or restrict how we use it, and withdraw consent. To use any of these rights, email <a href="mailto:micah@bondmo.com">micah@bondmo.com</a>. We will reply within a reasonable time.</p>
+
+<h2>7. Security</h2>
+<p>We take reasonable steps to protect the information we receive, and this site is served over HTTPS. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Please do not put sensitive information such as passwords or payment details in your message.</p>
+
+<h2>8. Children</h2>
+<p>This website is intended for businesses and is not directed at children. We do not knowingly collect information from anyone under 13.</p>
+
+<h2>9. International visitors</h2>
+<p>Optacity is based in the United States, and your information may be processed and stored there or wherever our providers operate. If you contact us from outside the US, you understand your information will be transferred to the US. Where required, we rely on appropriate safeguards for those transfers.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy from time to time. The "Last updated" date at the top shows when it last changed.</p>
+
+<h2>11. Contact</h2>
+<p>Optacity (the company behind BondMo), United States. Questions about this policy or your information? Email <a href="mailto:micah@bondmo.com">micah@bondmo.com</a>.</p>
+</main>
+<footer><span>&copy; <span data-year>2026</span> Optacity. BondMo is a product of Optacity.</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:micah@bondmo.com">micah@bondmo.com</a></footer>
+<script>document.querySelectorAll("[data-year]").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+<script>
+(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('nav');
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+  n.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+  document.addEventListener('pointerdown',function(e){if(!n.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  addEventListener('scroll',function(){n.classList.toggle('stuck',document.documentElement.scrollTop>20)},{passive:true})})();
+</script>
+</body>
+</html>
