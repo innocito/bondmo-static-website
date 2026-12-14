@@ -3,9 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BondMo | AI Fleet Management</title>
+<title>BondMo | AI Fleet Management for Vehicles and Rentals</title>
 <meta name="claude:search" content="Marketing landing page for BondMo, an AI fleet management product for vehicles and rentals. Scroll through animated sections on AI service prediction, return inspection, risk watch, vehicle records, data sources and integrations, then use the contact form. Light, modern design with teal accents, dark product panels, gradient glows and scroll animations. Similar to a SaaS startup homepage.">
-<meta name="description" content="AI fleet management for vehicles and rentals.">
+<meta name="description" content="BondMo is AI fleet management for vehicles and rentals. It reads manufacturer and telematics data to catch service, inspection and risk issues before they cost you a day on the road.">
+<link rel="canonical" href="https://bondmo.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f6f7fa">
+<meta name="author" content="Optacity">
+<link rel="icon" href="assets/icons/bondmo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BondMo">
+<meta property="og:title" content="BondMo | AI Fleet Management for Vehicles and Rentals">
+<meta property="og:description" content="BondMo is AI fleet management for vehicles and rentals. It reads manufacturer and telematics data to catch service, inspection and risk issues before they cost you a day on the road.">
+<meta property="og:url" content="https://bondmo.com/">
+<meta property="og:image" content="https://bondmo.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BondMo: AI fleet management for vehicles and rentals">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BondMo | AI Fleet Management for Vehicles and Rentals">
+<meta name="twitter:description" content="BondMo is AI fleet management for vehicles and rentals. It reads manufacturer and telematics data to catch service, inspection and risk issues before they cost you a day on the road.">
+<meta name="twitter:image" content="https://bondmo.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="BondMo: AI fleet management for vehicles and rentals">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://bondmo.com/#org","name":"Optacity","url":"https://bondmo.com/","logo":"https://bondmo.com/assets/apple-touch-icon.png","email":"micah@bondmo.com","brand":{"@type":"Brand","name":"BondMo"},"address":{"@type":"PostalAddress","addressCountry":"US"}},
+{"@type":"WebSite","@id":"https://bondmo.com/#site","url":"https://bondmo.com/","name":"BondMo","inLanguage":"en","publisher":{"@id":"https://bondmo.com/#org"}},
+{"@type":"SoftwareApplication","name":"BondMo","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"BondMo is AI fleet management for vehicles and rentals. It reads manufacturer and telematics data to catch service, inspection and risk issues before they cost you a day on the road.","url":"https://bondmo.com/","publisher":{"@id":"https://bondmo.com/#org"}}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -13,7 +41,7 @@
 /* Palette and fonts taken from the original BondMo page (assets/system.css + inline overrides). */
 :root{
   --bg:#f6f7fa; --surface:#e8eaee; --card:#ffffff; --ink:#081128; --muted:#4a5366;
-  --accent:#0e9f8e; --accent-ink:#111111; --accent-soft:#46d6c3;
+  --accent:#0e9f8e; --accent-dark:#0b7f72; --accent-ink:#111111; --accent-soft:#46d6c3;
   --inv-bg:#081128; --inv-surface:#151e35; --inv-ink:#f6f7fa; --inv-muted:#9197a4;
   --win:#0b1530; --win-ink:#e8ecf5; --win-muted:#8e99b0;
   --ok:#46d6c3; --warn:#f3c98b; --bad:#ff9b8f; --brand:#F25A38;
@@ -44,7 +72,7 @@ nav.bar ul a:hover::after{transform:scaleX(1)}
 .btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;font-family:var(--text);
   border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(8,17,40,.14)}
-.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent);position:relative;overflow:hidden}
+.btn.primary{background:var(--accent-dark);color:#fff;border-color:var(--accent-dark);position:relative;overflow:hidden}
 .btn.primary::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
 .btn.primary:hover::before{transform:translateX(120%)}
 .btn.primary svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
@@ -66,7 +94,7 @@ nav.bar ul a:hover::after{transform:scaleX(1)}
 h1{font-size:clamp(40px,6.6vw,80px);line-height:1.03;letter-spacing:-.04em;font-weight:700;margin:26px auto 22px;max-width:960px}
 h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.04em .06em .24em;margin:0 -.06em -.2em}
 h1 .w span{display:inline-block;padding-bottom:.12em;transform:translateY(110%);animation:rise 1s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + 200ms)}
-h1 .hl{background:linear-gradient(100deg,#0a7d70,var(--accent) 45%,#2fc7b2 75%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
+h1 .hl{background:linear-gradient(100deg,#0a6f64,var(--accent) 45%,#0b7f72 75%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
 .lead{max-width:640px;margin:0 auto 34px;color:var(--muted);font-size:19px}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .fade-in{opacity:0;animation:fadeUp 1s var(--ease) forwards;animation-delay:var(--d,0s)}
@@ -91,7 +119,7 @@ h1 .hl{background:linear-gradient(100deg,#0a7d70,var(--accent) 45%,#2fc7b2 75%,v
 .vrow em::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:pulse 2.2s infinite}
 .ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
 .vdet{padding:20px 22px;display:grid;gap:14px;align-content:start}
-.vdet h5{font:500 16px/1.3 var(--text);color:#fff;display:flex;justify-content:space-between}
+.vdet .vt{font:500 16px/1.3 var(--text);color:#fff;display:flex;justify-content:space-between}
 .kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .kv div{background:rgba(255,255,255,.05);border-radius:12px;padding:12px 14px}
 .kv small{display:block;color:var(--win-muted)}
@@ -107,7 +135,7 @@ h1 .hl{background:linear-gradient(100deg,#0a7d70,var(--accent) 45%,#2fc7b2 75%,v
 section{padding:100px 0}
 .section-head{max-width:860px;margin-bottom:50px}
 h2{font-size:clamp(30px,4.2vw,50px);line-height:1.07;letter-spacing:-.035em;font-weight:700}
-h2 .muted{color:#8a93a6}
+h2 .muted{color:#667085}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
 .s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s12{grid-column:span 12}
 @media(max-width:900px){.grid>*{grid-column:span 12!important}}
@@ -122,9 +150,9 @@ h2 .muted{color:#8a93a6}
 .mini{width:100%;background:var(--win);color:var(--win-ink);border-radius:14px;padding:16px 18px;font-size:13px;display:grid;gap:2px;
   box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 44px -26px rgba(8,17,40,.6);transition:transform .5s var(--ease)}
 .card:hover .mini{transform:translateY(-4px)}
-.mini h5{font:500 13px/1.3 var(--text);color:#9aa4b8;margin-bottom:4px}
+.mini h4{font:500 13px/1.3 var(--text);color:#9aa4b8;margin-bottom:4px}
 .mini .r{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}
-.mini h5+.r{border-top:0}
+.mini h4+.r{border-top:0}
 .mini .r b{color:#fff;font-weight:500;font-variant-numeric:tabular-nums}
 .mini .r b.warn{color:var(--warn)}.mini .r b.ok{color:var(--ok)}.mini .r b.bad{color:var(--bad)}
 /* mini rows stagger in */
@@ -145,7 +173,7 @@ h2 .muted{color:#8a93a6}
 .srcs{display:grid;gap:14px}
 .flow{height:100%;min-height:60px;width:100%}
 .flow path{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
-.live{margin-left:auto;font-size:11px;padding:3px 9px;border-radius:99px;background:rgba(14,159,142,.15);color:var(--accent);font-weight:600;display:flex;gap:6px;align-items:center}
+.live{margin-left:auto;font-size:11px;padding:3px 9px;border-radius:99px;background:rgba(14,159,142,.15);color:#0a6f64;font-weight:600;display:flex;gap:6px;align-items:center}
 .live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
 @media(max-width:900px){.dgram{grid-template-columns:1fr;gap:10px}.flow{display:none}}
 
@@ -221,7 +249,7 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .links{margin-top:90px;padding-top:36px;border-top:1px solid rgba(255,255,255,.12);display:grid;grid-template-columns:6fr 2fr 2fr 2fr;gap:24px}
 .links img{height:24px;margin-bottom:14px}
 .links p{color:var(--inv-muted);font-size:14px;max-width:320px}
-.links h4{font-size:14px;color:#fff;margin-bottom:12px}
+.links h3{font-size:14px;color:#fff;margin-bottom:12px}
 .links ul{list-style:none;display:grid;gap:8px;font-size:14px;color:var(--inv-muted)}
 .links a:hover{color:#fff}
 .legal{margin-top:40px;color:var(--inv-muted);font-size:13px}
@@ -247,6 +275,18 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes counter{to{transform:rotate(calc(var(--a)*-1 - 360deg))}}
 @keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.06)}}
+
+/* accessibility */
+.skip{position:fixed;left:16px;top:-80px;z-index:200;padding:12px 18px;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;transition:top .2s var(--ease)}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px;border-radius:6px}
+.closing :focus-visible,.win :focus-visible{outline-color:#7dd3fc}
+.btn:focus-visible,.menu-btn:focus-visible,.dd-btn:focus-visible{outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#main:focus{outline:0}
+.links a{display:inline-block;padding:4px 0}
+.legal a{display:inline-block;padding:6px 4px}
+@media(forced-colors:active){.btn,.menu-btn,.dd-btn,.field input,.field textarea{border:1px solid ButtonText}}
 
 /* ---------- responsive ---------- */
 .menu-btn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;position:relative;flex:none}
@@ -357,7 +397,8 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
 </style>
 </head>
 <body>
-<div id="progress"></div>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="progress" aria-hidden="true"></div>
 
 <nav class="bar" id="nav" aria-label="Main">
   <a href="#top" aria-label="BondMo home"><img src="assets/logo-light.svg" alt="BondMo" width="109" height="22"></a>
@@ -369,9 +410,9 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
   <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
 </nav>
 
-<main id="top">
-<header class="hero">
-  <div class="grid-bg"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<main id="main" tabindex="-1">
+<header class="hero" id="top">
+  <div class="grid-bg" aria-hidden="true"></div><div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
   <div class="wrap">
     <h1 aria-label="AI Fleet Management for Vehicles and Rentals">
       <span class="w" style="--i:0"><span class="hl">AI</span></span>
@@ -398,7 +439,7 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
             <div class="vrow"><b>Chevy Bolt</b><span>Depot A · 82% charge</span><em class="ok">Ready</em></div>
           </div>
           <div class="vdet">
-            <h5>Tesla Model 3 <span class="warn">Service due</span></h5>
+            <div class="vt">Tesla Model 3 <span class="warn">Service due</span></div>
             <div class="kv">
               <div><small>Odometer</small><strong><span data-count="25650" data-fmt="1">0</span> mi</strong></div>
               <div><small>Battery health</small><strong><span data-count="94">0</span>%</strong><div class="battery"><i></i></div></div>
@@ -416,13 +457,13 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
   <div class="section-head rv"><h2 id="ai-h">AI That Watches the Fleet. <span class="muted">It Tells You What Needs Your Attention.</span></h2></div>
   <div class="grid">
     <article class="card s4 rv"><h3>Predict Service Before It Breaks</h3><p>BondMo spots wear and fault patterns across the fleet and warns you to service a vehicle before its next booking.</p>
-      <div class="panel"><div class="mini"><h5>Predictive Service</h5>
+      <div class="panel"><div class="mini"><h4>Predictive Service</h4>
         <div class="r" style="--k:0">Tesla Model 3<b class="warn">Brakes, 6 days</b></div><div class="r" style="--k:1">Kia Niro<b class="warn">Tires, 14 days</b></div><div class="r" style="--k:2">Chevy Bolt<b class="ok">No action</b></div></div></div></article>
     <article class="card s4 rv" style="--d:.1s"><h3>Catch Inspection Gaps on Return</h3><p>BondMo reviews return photos and checklists, and sends gaps back to be fixed before the next rental.</p>
-      <div class="panel"><div class="mini"><h5>Return Inspection</h5>
+      <div class="panel"><div class="mini"><h4>Return Inspection</h4>
         <div class="r" style="--k:0">Front, rear, sides<b class="ok">Complete</b></div><div class="r" style="--k:1">Interior<b class="ok">Complete</b></div><div class="r" style="--k:2">Wheels<b class="bad">1 photo missing</b></div></div></div></article>
     <article class="card s4 rv" style="--d:.2s"><h3>Spot Risk Before a Vehicle Goes Out</h3><p>BondMo watches vehicle data and inspections, and alerts you when a vehicle needs a closer look.</p>
-      <div class="panel"><div class="mini"><h5>Risk Watch</h5>
+      <div class="panel"><div class="mini"><h4>Risk Watch</h4>
         <div class="r" style="--k:0">Kia Niro<b class="warn">Inspection overdue</b></div><div class="r" style="--k:1">Hyundai Kona<b class="warn">Return running late</b></div><div class="r" style="--k:2">Chevy Bolt<b class="ok">No action</b></div></div></div></article>
   </div>
 </div></section>
@@ -431,10 +472,10 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
   <div class="section-head rv"><h2 id="product-h">One System for the Whole Fleet. <span class="muted">Every Booking Follows the Vehicle.</span></h2></div>
   <div class="grid">
     <article class="card s6 rv"><h3>Track Every Vehicle</h3><p>Status, location, odometer, and service history for each vehicle, in one record.</p>
-      <div class="panel"><div class="mini"><h5>Vehicle Record</h5>
+      <div class="panel"><div class="mini"><h4>Vehicle Record</h4>
         <div class="r" style="--k:0">Status<b>Ready</b></div><div class="r" style="--k:1">Location<b>Depot A</b></div><div class="r" style="--k:2">Odometer<b>25,650 mi</b></div><div class="r" style="--k:3">Last service<b>Mar 12</b></div></div></div></article>
     <article class="card s6 rv" style="--d:.1s"><h3>Run Rentals End to End</h3><p>Bookings, handoff, return, deposits, and damage notes follow the vehicle, not a spreadsheet.</p>
-      <div class="panel"><div class="mini"><h5>Booking</h5>
+      <div class="panel"><div class="mini"><h4>Booking</h4>
         <div class="r" style="--k:0">Pickup<b>Fri 9:00 AM</b></div><div class="r" style="--k:1">Return<b>Sun 6:00 PM</b></div><div class="r" style="--k:2">Deposit<b>Held</b></div><div class="r" style="--k:3">Damage notes<b>None</b></div></div></div></article>
   </div>
 </div></section>
@@ -484,24 +525,24 @@ nav.bar.open .menu-btn span:nth-child(2){top:19px;transform:rotate(-45deg)}
 </div></div>
 </main>
 
-<footer class="closing" id="contact" aria-labelledby="close-h" style="margin-top:100px">
+<footer class="closing" id="contact" role="contentinfo" aria-labelledby="close-h" style="margin-top:100px">
   <div class="wrap">
     <div class="cform">
       <div class="section-head rv" style="margin:0"><h2 id="close-h">Get in Touch</h2><p>Tell us about your fleet and we'll show you how BondMo fits.</p></div>
       <form id="contact-form" class="rv" style="--d:.1s" novalidate>
-        <label class="field"><input type="text" name="name" autocomplete="name" placeholder=" " required><span>Name</span><small class="field__error">Enter your name</small></label>
-        <label class="field"><input type="email" name="email" autocomplete="email" placeholder=" " required><span>Email</span><small class="field__error">Enter a valid email, like name@company.com</small></label>
-        <div class="field full"><select name="role" tabindex="-1" aria-hidden="true"><option value="">Select one</option><option>Fleet owner</option><option>Rental operator</option><option>Fleet manager</option><option>Other</option></select><span>Which best describes you?</span></div>
-        <label class="field full"><textarea name="need" rows="4" placeholder=" "></textarea><span>Tell us about your fleet (optional)</span><small class="hint">Fleet size, vehicle types, and what you want to track or improve. It helps us shape BondMo before launch.</small></label>
+        <label class="field"><input type="text" name="name" autocomplete="name" placeholder=" " required aria-required="true" aria-describedby="err-name"><span>Name</span><small class="field__error" id="err-name" role="alert">Enter your name</small></label>
+        <label class="field"><input type="email" name="email" autocomplete="email" placeholder=" " required aria-required="true" aria-describedby="err-email"><span>Email</span><small class="field__error" id="err-email" role="alert">Enter a valid email, like name@company.com</small></label>
+        <div class="field full"><select name="role" tabindex="-1" aria-hidden="true"><option value="">Select one</option><option>Fleet owner</option><option>Rental operator</option><option>Fleet manager</option><option>Other</option></select><span id="role-label">Which best describes you?</span></div>
+        <label class="field full"><textarea name="need" rows="4" placeholder=" " aria-describedby="hint-need"></textarea><span>Tell us about your fleet (optional)</span><small class="hint" id="hint-need">Fleet size, vehicle types, and what you want to track or improve. It helps us shape BondMo before launch.</small></label>
         <div class="full btn-row" style="grid-column:1/-1"><button class="btn primary" type="submit">Send Message<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8"/><path d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button></div>
-        <p class="thanks" role="status" hidden><strong>Your email app should now open with your message ready.</strong> Press send to deliver it to us. Nothing opened? <a id="mail-fallback" href="#" style="text-decoration:underline">Open it again</a> or write to <a href="mailto:micah@bondmo.com" style="text-decoration:underline">micah@bondmo.com</a>.</p>
+        <p class="thanks" id="thanks" role="status" tabindex="-1" hidden><strong>Your email app should now open with your message ready.</strong> Press send to deliver it to us. Nothing opened? <a id="mail-fallback" href="#" style="text-decoration:underline">Open it again</a> or write to <a href="mailto:micah@bondmo.com" style="text-decoration:underline">micah@bondmo.com</a>.</p>
       </form>
     </div>
     <div class="links">
       <div><img src="assets/logo-dark.svg" alt="BondMo" width="119" height="24"><p>AI fleet management software for vehicles and rentals.</p></div>
-      <div><h4>Product</h4><ul><li><a href="#ai">AI</a></li><li><a href="#product">Overview</a></li></ul></div>
-      <div><h4>Platform</h4><ul><li><a href="#data">Vehicle Data</a></li><li><a href="#integrations">Integrations</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="mailto:micah@bondmo.com">Contact</a></li></ul></div>
+      <div><h3>Product</h3><ul><li><a href="#ai">AI</a></li><li><a href="#product">Overview</a></li></ul></div>
+      <div><h3>Platform</h3><ul><li><a href="#data">Vehicle Data</a></li><li><a href="#integrations">Integrations</a></li></ul></div>
+      <div><h3>Company</h3><ul><li><a href="mailto:micah@bondmo.com">Contact</a></li></ul></div>
     </div>
     <div class="legal">&copy; <span data-year>2026</span> Optacity. BondMo is a product of Optacity. <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
   </div>
@@ -544,20 +585,20 @@ if(!reduce)addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=
     n.setAttribute('aria-invalid',!n.value.trim());m.setAttribute('aria-invalid',!okE);
     if(!ok){(n.value.trim()?m:n).focus();return}
     var url=mailto();document.getElementById('mail-fallback').href=url;
-    f.querySelector('.btn-row').hidden=true;f.querySelector('.thanks').hidden=false;
+    f.querySelector('.btn-row').hidden=true;var t=f.querySelector('.thanks');t.hidden=false;t.focus();
     location.href=url;})})();
 
 // custom dropdown built from the role <select> (select stays the source of truth for the form)
 (function(){var sel=document.querySelector('.field select');if(!sel)return;var wrap=sel.closest('.field');wrap.classList.add('dd');
   var btn=document.createElement('button');btn.type='button';btn.className='dd-btn';btn.setAttribute('aria-haspopup','listbox');btn.setAttribute('aria-expanded','false');
   var list=document.createElement('ul');list.className='dd-list';list.id='role-list';list.setAttribute('role','listbox');list.tabIndex=-1;btn.setAttribute('aria-controls','role-list');
-  var lab=wrap.querySelector('span');btn.setAttribute('aria-label','Which best describes you?');
-  var items=[].map.call(sel.options,function(o,i){var li=document.createElement('li');li.setAttribute('role','option');li.textContent=o.text;if(!o.value)li.className='muted';li.dataset.i=i;list.appendChild(li);return li});
+  btn.id='role-btn';btn.setAttribute('aria-labelledby','role-label role-btn');
+  var items=[].map.call(sel.options,function(o,i){var li=document.createElement('li');li.setAttribute('role','option');li.id='role-opt-'+i;li.textContent=o.text;if(!o.value)li.className='muted';li.dataset.i=i;list.appendChild(li);return li});
   var act=0;
   function paint(){var o=sel.options[sel.selectedIndex];btn.textContent=o.text;btn.classList.toggle('placeholder',!o.value);items.forEach(function(li,i){li.setAttribute('aria-selected',i===sel.selectedIndex)})}
-  function mark(i){act=Math.max(0,Math.min(items.length-1,i));items.forEach(function(li,k){li.classList.toggle('act',k===act)});items[act].scrollIntoView({block:'nearest'})}
+  function mark(i){act=Math.max(0,Math.min(items.length-1,i));btn.setAttribute('aria-activedescendant',items[act].id);items.forEach(function(li,k){li.classList.toggle('act',k===act)});items[act].scrollIntoView({block:'nearest'})}
   function open(){wrap.classList.add('open');btn.setAttribute('aria-expanded','true');mark(sel.selectedIndex)}
-  function close(){wrap.classList.remove('open');btn.setAttribute('aria-expanded','false')}
+  function close(){wrap.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.removeAttribute('aria-activedescendant')}
   function pick(i){sel.selectedIndex=i;sel.dispatchEvent(new Event('change',{bubbles:true}));paint();close();btn.focus()}
   btn.addEventListener('click',function(){wrap.classList.contains('open')?close():open()});
   list.addEventListener('click',function(e){var li=e.target.closest('li');if(li)pick(+li.dataset.i)});
